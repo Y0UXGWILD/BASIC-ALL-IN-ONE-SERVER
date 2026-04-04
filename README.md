@@ -1,4 +1,4 @@
-# 🚀 Neon Mini-Server & Packet Inspector
+# 🚀  Mini-Server & Packet Inspector
 **A Python-based HTTP infrastructure for real-time network traffic monitoring.**
 
 ---
